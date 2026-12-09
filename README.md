@@ -1,8 +1,8 @@
 ## Hola, soy Emma 👋
 
-Desarrolladora frontend en Buenos Aires. Trabajo con **Angular y TypeScript** en los sistemas internos del Hospital Alemán, y en mis proyectos uso **React y Next.js**. Estoy en el último año de Ingeniería en Informática en la Universidad de Belgrano.
+Desarrolladora frontend en Buenos Aires. Hago mis proyectos con **React, Next.js y TypeScript**, y en el Hospital Alemán desarrollo sistemas internos. Estoy en el último año de Ingeniería en Informática en la Universidad de Belgrano.
 
-*Frontend developer in Buenos Aires. Angular and TypeScript at work, React and Next.js in my own projects.*
+*Frontend developer in Buenos Aires. I build with React, Next.js and TypeScript, and I develop internal systems at Hospital Alemán.*
 
 ### Proyectos
 
@@ -17,7 +17,7 @@ Desarrolladora frontend en Buenos Aires. Trabajo con **Angular y TypeScript** en
 
 ### Con qué trabajo
 
-Angular · React · Next.js · TypeScript · JavaScript · HTML · SCSS · Tailwind CSS · APIs REST · Supabase · MySQL · Git
+React · Next.js · TypeScript · JavaScript · Angular · HTML · SCSS · Tailwind CSS · APIs REST · Supabase · MySQL · Git
 
 ### Contacto
 
